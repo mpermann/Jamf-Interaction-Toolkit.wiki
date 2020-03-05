@@ -1,0 +1,1 @@
+🌈 Documentation is not my forté. If you would like to contribute please write me on MacAdmins slack \@cubandave
